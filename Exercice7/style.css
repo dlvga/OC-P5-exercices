@@ -51,3 +51,19 @@ section {
     margin-bottom: 20px;
 }
 
+/* Media query pour les écrans de 768px ou moins */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li {
+        margin: 10px 0;
+    }
+}
+

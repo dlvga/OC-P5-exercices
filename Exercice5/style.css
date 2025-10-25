@@ -1,34 +1,41 @@
+/* Style de base pour la navigation */
 nav {
     background-color: #333;
-    padding: 10px 0;
-    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
+
 nav ul {
+    display: flex;
     list-style: none;
     margin: 0;
     padding: 0;
 }
-nav li {
-    display: inline;
-    margin-right: 20px;
-}
-nav a {
-    color: #fff;
-    text-decoration: none;
-    font-size: 16px;
+
+nav ul li {
+    margin: 0;
 }
 
-/* Appliquer le style aux sections */
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+/* Style des sections */
 section {
-    padding: 50px 0;
-    text-align: center;
     min-height: 100vh;
+    padding: 60px 20px;
+    border-bottom: 1px solid #ccc;
 }
-section h1 {
-    font-size: 32px;
-    margin-bottom: 20px;
-}
-section p {
-    font-size: 18px;
-    min-height: 100vh;
+
+/* Défilement fluide */
+html {
+    scroll-behavior: smooth;
 }
